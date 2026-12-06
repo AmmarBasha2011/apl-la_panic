@@ -1,0 +1,20 @@
+{
+  "name": "la_panic",
+  "package": "la-panic",
+  "version": "1.0.0",
+  "title": "مكتبة la_panic — مكتبة la_panic للغة APL للغة APL",
+  "description": "مكتبة la_panic للغة APL. كلمات عربية للغة APL تلف حزمة la_panic.",
+  "entry": "la_panic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "la-panic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "la_panic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-la_panic"
+}
